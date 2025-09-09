@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - Tienda Digital</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <img src="logo.jpeg" alt="Logo Tienda" class="logo">
+    <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="ventas.html" class="activo">Productos</a></li>
+        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Catálogo de Productos</h2>
+    <div class="grid-productos">
+
+      <!-- Producto 1 -->
+      <div class="card">
+        <img src="editor video.jpeg" alt="Editor de Video">
+        <h3>Editor de Video</h3>
+        <p>Software profesional para edición.</p>
+        <span>$20</span>
+        <form action="mailto:tu-correo@ejemplo.com" method="post" enctype="text/plain">
+          <input type="hidden" name="Producto" value="Editor de Video">
+          <input type="hidden" name="Precio" value="20">
+          <label>Tu Nombre:</label>
+          <input type="text" name="Nombre" required>
+          <label>Tu Correo:</label>
+          <input type="email" name="Correo" required>
+          <label>Cantidad:</label>
+          <input type="number" name="Cantidad" min="1" value="1">
+          <button type="submit">Comprar</button>
+        </form>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="card">
+        <img src="ebook.jpeg" alt="Ebook Diseño">
+        <h3>Ebook de Diseño</h3>
+        <p>Técnicas modernas de UI/UX.</p>
+        <span>$10</span>
+        <form action="mailto:tu-correo@ejemplo.com" method="post" enctype="text/plain">
+          <input type="hidden" name="Producto" value="Ebook de Diseño">
+          <input type="hidden" name="Precio" value="10">
+          <label>Tu Nombre:</label>
+          <input type="text" name="Nombre" required>
+          <label>Tu Correo:</label>
+          <input type="email" name="Correo" required>
+          <label>Cantidad:</label>
+          <input type="number" name="Cantidad" min="1" value="1">
+          <button type="submit">Comprar</button>
+        </form>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="card">
+        <img src="juego.jpeg" alt="Juego Indie">
+        <h3>Juego Indie</h3>
+        <p>Diversión asegurada.</p>
+        <span>$18</span>
+        <form action="mailto:tu-correo@ejemplo.com" method="post" enctype="text/plain">
+          <input type="hidden" name="Producto" value="Juego Indie">
+          <input type="hidden" name="Precio" value="18">
+          <label>Tu Nombre:</label>
+          <input type="text" name="Nombre" required>
+          <label>Tu Correo:</label>
+          <input type="email" name="Correo" required>
+          <label>Cantidad:</label>
+          <input type="number" name="Cantidad" min="1" value="1">
+          <button type="submit">Comprar</button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Tienda Digital | Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
